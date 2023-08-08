@@ -1,0 +1,3 @@
+## Is my data safe on your instances?
+
+Yes, I enable 2FA (Security Keys + TOTP) on my hetzner account. View more [here](https://docs.hetzner.com/accounts-panel/accounts/two-factor-authentication/), As using this tutorial will make your dedicated server full disk encrypted (encryption at rest). Also some services also use end-to-end encryption as well, which means i also can't see your data. View more [here](https://wikiless.whateveritworks.org/wiki/End-to-end_encryption?lang=en)
